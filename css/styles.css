@@ -364,6 +364,33 @@ body {
   max-width: 680px;
 }
 
+.photography-syllabus-scroll {
+  max-width: 100%;
+}
+
+.photography-syllabus-table {
+  width: auto;
+  max-width: 100%;
+  border-collapse: collapse;
+}
+
+.photography-syllabus-table th,
+.photography-syllabus-table td {
+  border: 1px solid #cbd5e1;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.photography-syllabus-table thead {
+  background: #176783;
+  color: #fff;
+}
+
+.photography-syllabus-table tbody tr:nth-child(even) {
+  background: #eff0f3;
+}
+
 .book-meta {
   margin: 0;
   max-width: 720px;
