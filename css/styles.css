@@ -387,6 +387,10 @@ body {
   color: #fff;
 }
 
+.photography-syllabus-table thead th {
+  text-align: center;
+}
+
 .photography-syllabus-table tbody tr:nth-child(even) {
   background: #eff0f3;
 }
