@@ -356,7 +356,7 @@ body {
 .course-images .page-image {
   display: block;
   width: 100%;
-  max-width: none;
+  max-width: 680px;
   margin: 0;
 }
 
