@@ -112,6 +112,34 @@ body {
   background: #eff6ff;
 }
 
+.nav-group.books-nav > .dropdown {
+  left: auto;
+  right: 0;
+}
+
+.dropdown-item {
+  position: relative;
+}
+
+.dropdown-submenu {
+  position: absolute;
+  right: 100%;
+  top: -0.5rem;
+  display: none;
+  min-width: 15rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  padding: 0.5rem 0;
+  z-index: 10000;
+}
+
+.dropdown-item.has-submenu:hover > .dropdown-submenu,
+.dropdown-item.has-submenu:focus-within > .dropdown-submenu {
+  display: block;
+}
+
 .nav-group:hover .dropdown,
 .nav-group:focus-within .dropdown {
   display: block;
@@ -121,6 +149,15 @@ body {
   .nav-group:hover .dropdown,
   .nav-group:focus-within .dropdown {
     display: none;
+  }
+
+  .dropdown-submenu {
+    position: static;
+    display: block;
+    min-width: auto;
+    border: none;
+    box-shadow: none;
+    padding: 0 0 0 1rem;
   }
 }
 
@@ -241,6 +278,12 @@ body {
   }
 }
 
+@media (max-width: 639px) {
+  .trip-gallery .card {
+    padding: 1rem;
+  }
+}
+
 @media (min-width: 1024px) {
   .card-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -307,7 +350,7 @@ body {
 .trip-card-images {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.75rem;
+  gap: 1.5rem;
   margin-top: 2rem;
   margin-bottom: 1.2rem;
 }
@@ -326,7 +369,12 @@ body {
 }
 
 .trip-gallery .card h3 {
-  margin-bottom: 0.5rem;
+  min-height: 0;
+  margin-bottom: 1.2rem;
+}
+
+.trip-gallery .card p {
+  margin-top: 0;
 }
 
 .trip-card-images img {
@@ -436,6 +484,16 @@ body {
 @media (min-width: 1024px) {
   .site-nav {
     gap: 1.25rem;
+  }
+
+  .language-switch {
+    margin-left: 1.25rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .language-switch {
+    margin-left: 0.5rem;
   }
 }
 
